@@ -111,13 +111,17 @@ tr:last-child td{border-bottom:none}
 .gallery figure{background:var(--white);border:1px solid var(--line);padding:10px}
 .gallery img{aspect-ratio:4/3;object-fit:cover;width:100%}
 .gallery figcaption{font-size:.83rem;color:var(--muted);margin-top:8px;font-weight:600}
+.smallgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.smallgrid figure{background:var(--white);border:1px solid var(--line);padding:6px}
+.smallgrid img{aspect-ratio:3/4;object-fit:cover;object-position:top;width:100%}
+.smallgrid figcaption{font-size:.68rem;color:var(--muted);margin-top:5px;font-weight:600;line-height:1.35}
 .contact{background:var(--forest);color:#f3e9ea;border-bottom:none}
 .contact h2{color:var(--white)}
 .contact a{color:var(--sand)}
 .contact .affil{background:rgba(255,253,247,.08);border-color:rgba(216,201,163,.4);color:#f3e9ea}
 footer{background:var(--forest);color:#e8d5d8;padding:22px 0 34px;font-size:.9rem}
-@media(max-width:1000px){.journals{grid-template-columns:repeat(3,minmax(0,1fr))}.focus{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.hero-grid,.two{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:1fr}.feat img{max-width:220px}.tl{grid-template-columns:1fr;gap:4px}.journals{grid-template-columns:repeat(2,minmax(0,1fr))}.focus,.focus3,.gallery{grid-template-columns:1fr}table{display:block;overflow-x:auto}}
+@media(max-width:1000px){.smallgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.journals{grid-template-columns:repeat(3,minmax(0,1fr))}.focus{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero-grid,.two{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:1fr}.feat img{max-width:220px}.tl{grid-template-columns:1fr;gap:4px}.journals{grid-template-columns:repeat(2,minmax(0,1fr))}.focus,.focus3,.gallery{grid-template-columns:1fr}.smallgrid{grid-template-columns:repeat(3,minmax(0,1fr))}table{display:block;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -319,7 +323,7 @@ footer{background:var(--forest);color:#e8d5d8;padding:22px 0 34px;font-size:.9re
 <tr><td>2025</td><td>BMC Health Services Research</td><td>Springer Nature</td><td>1</td></tr>
 <tr><td>2025</td><td>Water Conservation Science &amp; Engineering</td><td>Springer Nature</td><td>1</td></tr>
 </table>
-<h4 style="color:var(--forest);margin:22px 0 10px">Reviewer certificates</h4><div class="gallery">
+<h4 style="color:var(--forest);margin:22px 0 10px">Reviewer certificates</h4><div class="smallgrid">
 <figure><a href="assets/certs/cert-discover-environment.svg"><img src="assets/certs/cert-discover-environment.svg" alt="Reviewer certificate — Discover Environment · 2026" loading="lazy"></a><figcaption>Discover Environment · 2026</figcaption></figure>
 <figure><a href="assets/certs/cert-sustainable-water.svg"><img src="assets/certs/cert-sustainable-water.svg" alt="Reviewer certificate — Sustainable Water Resources Management · 2026" loading="lazy"></a><figcaption>Sustainable Water Resources Management · 2026</figcaption></figure>
 <figure><a href="assets/certs/cert-discover-sustainability.svg"><img src="assets/certs/cert-discover-sustainability.svg" alt="Reviewer certificate — Discover Sustainability · 2025" loading="lazy"></a><figcaption>Discover Sustainability · 2025</figcaption></figure>
@@ -331,7 +335,7 @@ footer{background:var(--forest);color:#e8d5d8;padding:22px 0 34px;font-size:.9re
 <figure><a href="assets/certs/cert-frontiers-social-ecological.svg"><img src="assets/certs/cert-frontiers-social-ecological.svg" alt="Reviewer certificate — Social-Ecological Urban Systems · 2026" loading="lazy"></a><figcaption>Social-Ecological Urban Systems · 2026</figcaption></figure>
 </div>
 <h3 class="serif" style="color:var(--forest);margin:26px 0 12px">In the news</h3>
-<div class="gallery">
+<div class="smallgrid">
 <figure><a href="https://www.bioscience.com.pk/en/subject/technology/scientists-tested-ai-weather-forecasts-across-24-stations-but-they-underestimated-severe-winds"><img src="assets/news-bioscience.svg" alt="BioScience news article screenshot — Scientists Tested AI Weather Forecasts Across 24 Stations" loading="lazy" style="width:100%;border:1px solid var(--line)"></a><figcaption>BioScience, 22 December 2026 — “Scientists Tested AI Weather Forecasts Across 24 Stations, but They Underestimated Severe Winds”</figcaption></figure>
 <figure><a href="https://chemurgy.vpresearch.iastate.edu/news/2026/2026-epscor-summit-team-highlights"><img src="assets/news-epscor.svg" alt="Iowa NSF EPSCoR summit highlights — Mirza Md Tasnim Mukarram" loading="lazy" style="width:100%;border:1px solid var(--line)"></a><figcaption>Iowa State University · Iowa NSF EPSCoR — 2026 EPSCoR Summit Team Highlights</figcaption></figure>
 </div>
